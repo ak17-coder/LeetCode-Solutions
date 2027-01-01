@@ -37,9 +37,9 @@ class Solution {
             if(ele2 == nums[i]) cnt2++;
         }
 
-        int min = (int) (nums.length / 3);
-        if(cnt1 > min) l.add(ele1);
-        if(cnt2 > min && ele1 != ele2) l.add(ele2);
+        int min = (int) (nums.length / 3) + 1;
+        if(cnt1 >= min) l.add(ele1);
+        if(cnt2 >= min && ele1 != ele2) l.add(ele2);
         return l;
     }
 }
